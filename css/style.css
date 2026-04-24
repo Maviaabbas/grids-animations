@@ -1,0 +1,60 @@
+h3 {
+    color: red;
+}
+box{
+    height: 100px;
+    background-color: red;
+}
+.box1{
+    margin-top: 25px; 
+    float: left;
+    height: 50px;
+    width: 50px;
+    background-color: green;
+}
+.box2{
+     margin-top: 25px; 
+    line-height: 100px;
+    float: right;
+    height: 50px;
+    width: 50px;
+    background-color: rgb(38, 0, 128);
+}
+.h4{
+    background-color: brown;
+    clear: both;
+}
+nav{
+    background-color: blue;
+    height: 80px;
+    left: 10px;
+    right: 10px;
+    top: 0;
+    position: absolute;
+    position: sticky;
+}
+.nav h1{
+    float: left;
+    line-height: 80px;
+    margin-left: 170px;
+}
+.nav ul{
+    float: right;
+    list-style-type: none;
+    margin-right: 160px;
+}
+.nav ul li{
+    float: left;
+    line-height: 80px;
+    margin-right:10px;
+    text-transform: uppercase;
+}
+.nav ul li a{
+    text-decoration: none;
+    color: rgb(182, 176, 176);
+    font-weight:bolder;
+}
+
+.nav ul li a:hover{
+    color: tomato;
+}
